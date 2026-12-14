@@ -1,4 +1,4 @@
-<div id="block-<?php echo $this->blockId; ?>" class="region <?php echo $this->regionClass; ?> data-target-region-id="<?php echo $this->targetID; ?>">
+<div id="block-<?php echo $this->blockId; ?>" class="region <?php echo $this->regionClass; ?>" data-target-region-id="<?php echo $this->targetID; ?>">
     <?php if ($title): ?>
         <h2><?php echo $title;?></h2>
     <?php endif;?>
@@ -7,7 +7,7 @@
         <?php
             $item = $attachment->item();
         ?>
-        <div class="item resource media-group-item<?php foreach ($attachmentOptions as $attachmentOption => $defaultVal) {echo ' slide-' . $attachmentOption . '-' . ${'attachment' . ucfirst($attachmentOption)}[$key];}?>">
+        <div class="item resource media-group-item">
             <?php if ($item):
                 $title = $this->plugin('escapeHtml')($item->displayTitle());
                 $media = $attachment->media() ?: $item->primaryMedia();
